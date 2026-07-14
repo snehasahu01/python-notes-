@@ -1,4 +1,5 @@
 #list 
+# list = [](square brecet)
 # a = 23
 # b = 34
 # c = 45

@@ -140,7 +140,7 @@
 #         print(f"fectoril{i}")
 #     else:
 #         print(f"{i}not a fectorial")
-# question 25
+# # question 25
 # a = int(input("tell me the number: "))
 # sum = 0
 # for i in range(1,a):

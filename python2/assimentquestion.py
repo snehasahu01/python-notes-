@@ -1,3 +1,4 @@
+#assiment question 1
 # a = ("Name**is**james")
 # # b = ("Is")
 # # c = ("James")
@@ -37,6 +38,7 @@
 # print("hello","world")
 # a = 42
 # print(type((a)))
+
 # shite no 2
 # homework 1
 # a = int(input("Enter a number:-"))
@@ -90,6 +92,7 @@
 # product = (a*b)
 # division = (a/b)
 # print((sum ),(product),(difference),(division))
+
 # shite no 3
 # question 1
 # a = int(input("enter a number:- "))
@@ -160,7 +163,8 @@
 # if  1 <= num <= 100:
 #     print("range")
 # else:
-#     print("not a range")        
+#     print("not a range")    
+#     
 # shite no 4
 #  question 13
 # a = int(input("emter a number:-"))
@@ -248,7 +252,8 @@
 # elif a<0:
 #     print("number is less then 0 ")
 # else:
-#     print("number is equal to 0")        
+#     print("number is equal to 0")     
+#    
 # shite no 5
 # question 1
 # a = int(input("enter a numbner:-"))
@@ -313,6 +318,7 @@
 #     rev = digit + rev
 #     print("reverse = ",rev)
 # question 10 
+
 # shite no 6
 # question 1
 # a = "hello"
@@ -344,6 +350,7 @@
 # question10
 # a = "computer"
 # print(a[0:5:1])
+
 # shite no 7
 # queation 1
 # a = int(input("enetr a number:- "))
@@ -407,6 +414,7 @@
 #     print("its equal to 5")
 # else:
 #     print("its not equal to 5")
+
 # shite no 7
 # question 1 
 # a = int(input("eneter a number:- "))
@@ -428,6 +436,7 @@
 # a = int(input("enetr a number:- "))
 # for i in range(10,0,-1):
 #     print(i)
+
 # shite no 8
 # question 1
 # num = int(input("Enter a number: "))
@@ -572,6 +581,7 @@
 #         j += 1
 #     print()
 #     i +=1
+
 # shite no 10
 # question 1
 # a = [1,2,3,4,5]
@@ -622,8 +632,7 @@
 # a = [1,2,3]
 # print(sum(a))
 
-
-
+#shite no 11
 # function question prectice
 # def sneha():
 #     print("hello sneha how are you ")
@@ -680,3 +689,344 @@
 #     print(n,end=" ")
 #     number(n+2)
 # number(2)
+
+# l = [1,2,3,4,5,6,7]
+# k = 3
+# for i in range(k):
+#     lent = l[len(l)-1]
+#     for j in range(len(l)-1,0,-1):
+#         l[j] = l[j-1]
+#     l[0] = lent
+# print(l)
+
+# def green(l,k):
+#     l = [1,2,3,4,5,6]
+#     k = 2
+#     for i in range(k):
+#         lent = l[len(l)-1]
+#         for j in range(len(l)-1,0,-1):
+#             l[j] = l[j-1]
+#         l[0] = lent
+#     return l
+# l = [1,2,3,4,5,6]
+# k = 2
+# print(green(l,k))
+
+# function shite no 12
+# question 1
+# def prime(n):
+#     if n %2==0:
+#         return True
+#     else:
+#         return False
+# a = int(input("enter a number: "))
+# if prime(a):
+#     print("its a prime number")
+# else:
+#     print("not a prime number")
+#question 2
+# def sumnumber(n):
+#     return n * (n + 1) // 2
+# print(sumnumber(5))
+# quesion 3 
+# def count_vowels(text):
+#     vowels = "aeiouAEIOU"
+#     count = 0
+#     for char in text:
+#         if char in vowels:
+#             count+=1
+#     return count
+# word = "python"
+# print("Number of vowels:",count_vowels(word))
+# quesion 4 
+# def fibonacci(n):
+#     a,b = 0,1
+#     for i in range(n):
+#         print(a,end=" ")
+#         a,b = b,a+b
+# n = 6
+# fibonacci(n)
+# question 5
+# def largest():
+#     l = [10,20,4,45,99]
+#     for i in range(l):
+#         print(i)
+
+#shite no 13
+#question 1 
+# class student:
+#     def __init__(self,name,age):
+#         self.name = name 
+#         self.age = age 
+#     def show(self):
+#         print(self.name)
+#         print(self.age)
+# obj = student("rahul",28)
+# obj.show()
+        
+#question 2
+# class car:
+#     def __init__(self,car_name,car_price):
+#         self.car_name = car_name
+#         self.car_price = car_price
+#     def show(self):
+#         print("car name: ",self.car_name)
+#         print("car price: ",self.car_price)
+# obj = car("bmw",50000)
+# obj.show()        
+
+#question 3 
+# class named_employee:
+#     def __init__(self,employee_name,employee_salare):
+#         self.employee_name = employee_name
+#         self.employee_salare = employee_salare
+#     def show(self):
+#         print("employee name : ",self.employee_name)
+#         print("employee salare: ",self.employee_salare)
+# obj = named_employee("sneha",50000)
+# obj.show()
+
+#question 4
+# class named_mobile:
+#     def __init__(self,mobile_name,mobile_ram):
+#         self.mobile_name = mobile_name
+#         self.mobile_ram = mobile_ram
+#     def show(self):
+#         print("mobile name: ",self.mobile_name)
+#         print("Ram: ",self.mobile_ram)
+# obj = named_mobile("realme narjo 60",168)
+# obj.show() 
+
+# question 5
+# class student:
+#     def __init__(self,student_name,cource):
+#         self.student_name = student_name
+#         self.cource = cource
+#     def show(self):
+#         print("student name: ",self.student_name)
+#         print("coruse: ",self.cource)
+# obj = student("aman","python")
+# obj.show()
+
+#question 6 
+# class labtop: 
+#     def __init__(self,laptop_brande,processor):
+#         self.laptop_brande = laptop_brande
+#         self.processor = processor
+#     def show(self):
+#         print("laptop brand",self.laptop_brande)
+#         print("brand",self.processor)
+# obj = labtop("lwnovo","i7")
+# obj.show()
+
+#question 7
+# class book:
+#     def __init__(self,book_name,prise):
+#         self.book_name = book_name
+#         self.prise = prise
+#     def show(self):
+#         print("book name: ",self.book_name)
+#         print("prise: ",self.prise)
+# obj = book("python",100)
+# obj.show()
+
+#question 8 
+# class teacher:
+#     def __init__(self,teacher_name,subject):
+#         self.teacher_name = teacher_name
+#         self.subject = subject
+#     def show(self):
+#         print("teacher name: ",self.teacher_name)
+#         print("subject: ",self.subject)
+# obj = teacher("neha","math")
+# obj.show()
+
+#question 9 
+# class named_animal:
+#     def __init__(self,animal_name):
+#         self.animal_namme = animal_name
+#     def show(self):
+#         print(self.animal_namme)
+# obj1 = named_animal("han")
+# obj2 = named_animal("froge")
+# obj1.show()
+# obj2.show()
+
+#questioon 10
+# class banck:
+#     def __init__(self,account_holder_name,balance):
+#         self.account_holder_name = account_holder_name
+#         self.balance = balance
+#     def show(self):
+#         print("name: ",self.account_holder_name)
+#         print("balance: ",self.balance)
+# obj = banck("ritic",50000)
+# obj.show()
+
+# shite no 14
+#question 1 
+# class student:
+#     def __init__(self,name,math,scince,english):
+#         self.name = name
+#         self.math = math
+#         self.scince = scince
+#         self.english = english
+#     def calculate_total(self):
+#         return self.math + self.scince + self.english
+#     def calculate_average(self):
+#         return self.calculate_total()/3
+#     def display(self):
+#         print("name: ",self.name)
+#         print("total marks: ",self.calculate_total())
+#         print("average marks: ",self.calculate_average())
+# name = input()
+# math = int(input())
+# scince = int(input())
+# english = int(input())
+# obj = student(name,math,scince,english)
+# obj.display()
+
+#questionn 2 
+# class banckaccount:
+#     def __init__(self,balance):
+#         self.balance = balance
+#     def deposite(self,amount):
+#         self.balance += amount
+#     def withdraw(self,amount):
+#         self.balance += amount
+#     def display_balance(self):
+#         print("current balance: ",self.balance)
+# balance = int(input())
+# deposit_amount = int(input())        
+# withdraw_amount = int(input())
+# account = banckaccount(balance)
+# account.deposite(deposit_amount)
+# account.withdraw(withdraw_amount)
+# account.display_balance()
+
+#question 3 
+# class rectengal:
+#     def __init__(self,length,breadth):
+#         self.length = length
+#         self.breadth = breadth
+#     def area(self):
+#         return self.length * self.breadth
+#     def perimeter(self):
+#         return 2 * (self.length + self.breadth)
+#     def show(self):
+#         print("area",self.area())
+#         print("perimeter",self.perimeter())
+# length = int(input())
+# breadth = int(input())
+# obj = rectengal(length,breadth)
+# obj.show()
+        
+#question 4 
+# class employee:
+#     def __init__(self,name,salare):
+#         self.name = name 
+#         self.salare = salare
+#     def bonus(self):
+#         return self.salare * 10 // 100
+#     def display(self):
+#         print("employee:",self.name)
+#         print("bonus:",self.bonus())
+# name = input()
+# salary = int(input())
+# obj = employee(name,salary)
+# obj.display()
+
+#question 5
+# class product:
+#     def __init__(self,prodect,prise,qulate):
+#         self.prodect = prodect
+#         self.prise = prise
+#         self.qulate = qulate
+#     def total_bill(self):
+#         return self.prise * self.qulate
+#     def display(self):
+#         print("total bill: ",self.total_bill())
+# prodect = input()
+# prise = int(input())
+# qulate = int(input())
+# obj = product(prodect,prise,qulate)
+# obj.display()        
+
+#question 6
+# class circle:
+#     def __init__(self,radius):
+#         self.radius = radius
+#     def area(self):
+#         return 3.14 * self.radius * self.radius
+#     def circumference(self):
+#         return 2*3.14 * self.radius
+#     def show(self):
+#         print("area:",self.area())
+#         print("circumference:",self.circumference())
+# radius = int(input())
+# obj = circle(radius)
+# obj.show()
+
+#question 7 
+# class movie:
+#     def __init__(self,name,rating):
+#         self.name = name 
+#         self.rating = rating
+#     def category(self):
+#         if self.rating > 8:
+#             return "excellent"
+#         else:
+#             return "good"
+#     def display(self):
+#         print("movie: ",self.name)
+#         print("category:",self.category())
+# name = input()
+# rating = float(input())
+# obj = movie(name,rating)
+# obj.display()        
+
+#queation 8
+# class book:
+#     def __init__(self,book,athore,prise):
+#         self.book = book
+#         self.athore = athore
+#         self.prise = prise
+#     def show(self):
+#         print("book",self.book)
+#         print("athore",self.athore)
+#         print("prise",self.prise)
+# book_name = input()
+# athore = input()
+# prise = int(input())
+# obj = book(book_name,athore,prise)
+# obj.show()
+
+#question 9 
+# class elactrikalbill:
+#     def __init__(self,unite):
+#         self.unite = unite
+#     def total_bill(self):
+#         return  self.unite * 8        
+#     def show(self):
+#         print("total bill",self.total_bill())
+# unite = int(input())
+# obj = elactrikalbill(unite)
+# obj.show()
+
+#questionn 10
+# class course: 
+#     def __init__(self,name,lectures,completed_lectures):
+#         self.name = name 
+#         self.lectures = lectures
+#         self.completed_lectures = completed_lectures
+#     def progress(self):
+#         return (self.completed_lectures/self.lectures)*100
+#     def display(self):
+#         print("coutse: ",self.name)
+#         print("progress: ",str(self.progress())+"%")
+# name = input()
+# lectures = int(input())
+# comleted_lectures = int(input())
+# obj = course(name,lectures,completed_lectures=6)
+# obj.display()
+        

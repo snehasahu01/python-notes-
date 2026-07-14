@@ -72,3 +72,49 @@
 #     print(n,end=" ")
 
 # number(3)
+
+
+
+#  basek question and explaretion
+# def add (a,b,c) #yaha a,b kya hai parameters 
+# print(a+b+C)
+# add (12,23,45)
+# problem is what if hume hi ni pata ki kitne parameter hone wale hai to solution h ki : solution : using args
+#  arge : *variable_name
+# args values ko accept kate hai in the from tuple
+# def add (*sneha):
+#     print(type(a))
+#     print(a)
+# add(10,20,30,40) ye tuple from me jaye ga 
+# def add(*sneha):
+#     for i in sneha:
+#         print(i)
+# add(12,34,556,12,35)
+# def (a,d) # a,b ko position perametar h  
+# def polio (name,age,pin,contact):
+#     print(name,age,pin,contact)
+# polio(name="sneha",age=21,pin=12344,contact=123444444456) # esa keyword arguments bolte h 
+# kwargs : keyword argument 
+# denote : **variadle_name :> 
+# kwargs : accepts krte ha sari values ko in the from of dictionary
+# parametr woh :. Key
+# argument woh : values 
+
+# def polio(**variable):
+#     print(type(variable))
+#     print(variable)
+# polio(name="sneha",age = 22 , school = "sjs" )
+
+# def polio(**variable):
+#     for i in variable:
+#         print(f"parameter -> {i} and argument -> {variable[i]}")
+# polio(name="sneha",age = 22 , school = "sjs" )
+# lambda fumction -> jab ek function ek line ma aa jata h 
+# lambda -> keyword  ek variable ko convert kiya function ma 
+# a,b: a+b -> agr a and b variable ma kuch value aayege to hi a=b chale ga varna ni chale ga  
+# def add(a,b):
+#     print(a+b)
+# add(12,34) 
+
+# add = lambda a,b : a+b
+# print(add(10,20))

@@ -40,3 +40,8 @@
 # else:
 #     print("file does not exists")
 
+# file me ham (read , write ,apend, create) kar sakte h 
+# or folder me bas 2 cheja kar sakte h ()
+
+# pk ui banane ke liay use karete h 
+
